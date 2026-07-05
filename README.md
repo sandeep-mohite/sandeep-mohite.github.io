@@ -26,3 +26,4 @@ Update these placeholders in `index.html`:
 Your site will be available at:
 
 `https://YOUR-GITHUB-USERNAME.github.io/sandeep-resume/`
+# sandeep-mohite.github.io
